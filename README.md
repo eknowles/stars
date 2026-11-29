@@ -28,7 +28,6 @@
 - [Makefile](#makefile)
 - [Nix](#nix)
 - [Nushell](#nushell)
-- [Objective-C](#objective-c)
 - [Others](#others)
 - [PHP](#php)
 - [Perl](#perl)
@@ -502,10 +501,6 @@
 
 - [nushell/awesome-nu](https://github.com/nushell/awesome-nu) - A curated list of awesome tools that work within the nu language ecosystem e.g. nushell, scripts, nana, etc.
 
-## Objective-C 
-
-- [aaronpk/Overland-iOS](https://github.com/aaronpk/Overland-iOS) - 📌 GPS logger for iOS devices
-
 ## Others 
 
 - [dstl/SAPIENT-Proto-Files](https://github.com/dstl/SAPIENT-Proto-Files) - 
@@ -717,7 +712,7 @@
 
 ## Shell 
 
-- [b1rdmania/claude-plain-english-skill](https://github.com/b1rdmania/claude-plain-english-skill) - Claude Code and Codex skill/plugin: strip AI tics and apply Orwell/Gowers plain-English rules
+- [b1rdmania/claude-plain-english-skill](https://github.com/b1rdmania/claude-plain-english-skill) - Claude Code, Codex and Grok Bot skill/plugin: strip AI tics and apply Orwell/Gowers plain-English rules
 - [ps06756/Designing-Data-Intensive-Applications](https://github.com/ps06756/Designing-Data-Intensive-Applications) - Notes for the book "Designing Data Intensive Applications"
 - [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) - Proxmox VE Helper-Scripts (Community Edition)
 - [prodrigestivill/docker-postgres-backup-local](https://github.com/prodrigestivill/docker-postgres-backup-local) - Backup PostgresSQL to local filesystem with periodic backups and rotate backups.
@@ -741,6 +736,7 @@
 
 - [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 - [Stengo/DeskPad](https://github.com/Stengo/DeskPad) - A virtual monitor for screen sharing
+- [aaronpk/Overland-iOS](https://github.com/aaronpk/Overland-iOS) - 📌 GPS logger for iOS devices
 
 ## TypeScript 
 
