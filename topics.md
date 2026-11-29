@@ -1730,7 +1730,7 @@
 - [ConductorOne/baton-sdk](https://github.com/ConductorOne/baton-sdk) - Build a Baton connector for your services in golang.
 - [7h30th3r0n3/Evil-M5Project](https://github.com/7h30th3r0n3/Evil-M5Project) - Evil-M5Project is an innovative tool developed for ethical  hacking and exploration of WiFi networks. It's compatible with Cardputer, Atoms3, Fire, core2. You can scan, monitor, and interact with WiFi
 - [dstl/Stone-Soup](https://github.com/dstl/Stone-Soup) - A software project to provide the target tracking community with a framework for the development and testing of tracking algorithms.
-- [b1rdmania/claude-plain-english-skill](https://github.com/b1rdmania/claude-plain-english-skill) - Claude Code and Codex skill/plugin: strip AI tics and apply Orwell/Gowers plain-English rules
+- [b1rdmania/claude-plain-english-skill](https://github.com/b1rdmania/claude-plain-english-skill) - Claude Code, Codex and Grok Bot skill/plugin: strip AI tics and apply Orwell/Gowers plain-English rules
 - [moonbitlang/awesome-moonbit](https://github.com/moonbitlang/awesome-moonbit) - A curated collection of awesome MoonBit tools, frameworks, libraries and articles.
 - [cedar-policy/cedar](https://github.com/cedar-policy/cedar) - Implementation of the Cedar Policy Language
 - [Systems-Modeling/SysML-v2-Release](https://github.com/Systems-Modeling/SysML-v2-Release) - The latest incremental release of SysML v2. Start here.
