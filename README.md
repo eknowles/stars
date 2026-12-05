@@ -94,6 +94,7 @@
 
 ## CSS 
 
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 - [ryanoasis/nerd-fonts](https://github.com/ryanoasis/nerd-fonts) - Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, & more
 - [Viglino/font-gis](https://github.com/Viglino/font-gis) - Icon font and SVG for use with GIS and spatial analysis tools
 - [architecture-decision-record/architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) - Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
@@ -665,7 +666,7 @@
 
 ## Rust 
 
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
 - [earth-mover/icechunk](https://github.com/earth-mover/icechunk) - Open-source, cloud-native transactional tensor storage engine
 - [BertCh/spatiotemporal-tiles](https://github.com/BertCh/spatiotemporal-tiles) - The open format and Rust toolchain for time-aware vector tiles: stream full-fidelity spatiotemporal data by map viewport AND time window from a static host or a live database
 - [zvec-ai/zvec-grep](https://github.com/zvec-ai/zvec-grep) - Local-first search across your workspace, built for humans and AI agents.
@@ -744,7 +745,7 @@
 - [BertCh/poopdeck.gl](https://github.com/BertCh/poopdeck.gl) - Time-aware renderers for SpatioTemporal Tiles: deck.gl, Three.js, MapLibre and Cesium backends, playback, and the poopdeck.gl showcase
 - [openobserve/openobserve](https://github.com/openobserve/openobserve) - Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative t
 - [lichtblick-suite/lichtblick](https://github.com/lichtblick-suite/lichtblick) - Lichtblick is an integrated visualization and diagnosis tool for robotics, available in your browser or as a desktop app on Linux, Windows, and macOS.
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything with agents, from app behavior down to native binaries.
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM
 - [ngageoint/grid-js](https://github.com/ngageoint/grid-js) - Grid Javascript Library
 - [ngageoint/gars-js](https://github.com/ngageoint/gars-js) - Global Area Reference System Javascript Library
 - [foldkit/foldkit](https://github.com/foldkit/foldkit) - 
