@@ -131,6 +131,7 @@
 ## Go 
 
 - [ConductorOne/baton-sdk](https://github.com/ConductorOne/baton-sdk) - Build a Baton connector for your services in golang.
+- [databasus/databasus](https://github.com/databasus/databasus) - PostgreSQL backup tool with Point-In-Time-Recovery and restore verification
 - [tphakala/birdnet-go](https://github.com/tphakala/birdnet-go) - Self-hosted realtime soundscape analyser for birds, bats and other wildlife. Multi-model local AI inference, runs 24/7 on a Raspberry Pi.
 - [turbot/steampipe](https://github.com/turbot/steampipe) - Zero-ETL, infinite possibilities. Live query APIs, code & more with SQL. No DB required.
 - [turbot/tailpipe](https://github.com/turbot/tailpipe) - select * from logs; Tailpipe is an open source SIEM for instant log insights, powered by DuckDB. Analyze millions of events in seconds, right from your terminal.
@@ -484,6 +485,7 @@
 
 ## Lua 
 
+- [dcs-retribution/dcs-retribution](https://github.com/dcs-retribution/dcs-retribution) - Dynamic campaign mission generator for DCS World
 - [NvChad/NvChad](https://github.com/NvChad/NvChad) - Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.
 
 ## MDX 
@@ -667,6 +669,7 @@
 
 ## Rust 
 
+- [Rexeh/kinfolio](https://github.com/Rexeh/kinfolio) - Self-hosted family wall-calendar maker for Immich. Creates print-ready PDFs to make your own custom calendars as a family.
 - [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
 - [earth-mover/icechunk](https://github.com/earth-mover/icechunk) - Open-source, cloud-native transactional tensor storage engine
 - [BertCh/spatiotemporal-tiles](https://github.com/BertCh/spatiotemporal-tiles) - The open format and Rust toolchain for time-aware vector tiles: stream full-fidelity spatiotemporal data by map viewport AND time window from a static host or a live database
@@ -761,7 +764,6 @@
 - [eraserlabs/eraser-diagrams](https://github.com/eraserlabs/eraser-diagrams) - 
 - [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) - BookOrbit: Your Reading Space
 - [obsidianmd/knap](https://github.com/obsidianmd/knap) - A simple template language that turns data into Markdown.
-- [databasus/databasus](https://github.com/databasus/databasus) - PostgreSQL backup tool with Point-In-Time-Recovery and restore verification
 - [alchemy-run/alchemy](https://github.com/alchemy-run/alchemy) - Infrastructure as Effects
 - [manzt/zarrita.js](https://github.com/manzt/zarrita.js) - A JavaScript toolkit for working with chunked, compressed, n-dimensional arrays
 - [vercel/chat](https://github.com/vercel/chat) - Universal chat layer for building bots and agents.
