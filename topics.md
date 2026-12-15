@@ -8,7 +8,6 @@
 - [3d](#3d)
 - [agent](#agent)
 - [agent-skills](#agent-skills)
-- [agentic-ai](#agentic-ai)
 - [agents](#agents)
 - [ai](#ai)
 - [ai-agent](#ai-agent)
@@ -213,7 +212,6 @@
 - [sketch](#sketch)
 - [sql](#sql)
 - [sqlite](#sqlite)
-- [static-site-generator](#static-site-generator)
 - [storybook](#storybook)
 - [sublime-text](#sublime-text)
 - [support](#support)
@@ -268,10 +266,6 @@
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 - [github/awesome-copilot](https://github.com/github/awesome-copilot) - Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
-
-## agentic-ai 
-
-- [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) - An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
 
 ## agents 
 
@@ -1718,6 +1712,8 @@
 
 ## others 
 
+- [Rexeh/kinfolio](https://github.com/Rexeh/kinfolio) - Self-hosted family wall-calendar maker for Immich. Creates print-ready PDFs to make your own custom calendars as a family.
+- [dcs-retribution/dcs-retribution](https://github.com/dcs-retribution/dcs-retribution) - Dynamic campaign mission generator for DCS World
 - [Nutlope/hallmark](https://github.com/Nutlope/hallmark) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 - [opengeospatial/ogcapi-processes](https://github.com/opengeospatial/ogcapi-processes) - 
 - [vcarl/sashay](https://github.com/vcarl/sashay) - Sliding panes for the web: React components with a zero-dependency core.
@@ -2423,13 +2419,6 @@
 - [nocodb/nocodb](https://github.com/nocodb/nocodb) - 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative
 - [pubkey/rxdb](https://github.com/pubkey/rxdb) - The local-first database that runs on every JS runtime and replicates with your existing backend - no vendor, no lock-in - https://rxdb.info/
 - [typeorm/typeorm](https://github.com/typeorm/typeorm) - TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.
-
-## static-site-generator 
-
-- [jackyzha0/quartz](https://github.com/jackyzha0/quartz) - 🌱 a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites
-- [brisa-build/brisa](https://github.com/brisa-build/brisa) - The Web Platform Framework.
-- [slatedocs/slate](https://github.com/slatedocs/slate) - Beautiful static documentation for your API
-- [jnordberg/wintersmith](https://github.com/jnordberg/wintersmith) - A flexible static site generator
 
 ## storybook 
 
