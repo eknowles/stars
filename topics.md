@@ -1307,7 +1307,7 @@
 
 ## json 
 
-- [gepheum/skir](https://github.com/gepheum/skir) - Types that travel.
+- [gepheum/skir](https://github.com/gepheum/skir) - A schema language for data models and type-safe RPCs. The compiler generates code in 20 languages.
 - [sourcemeta-research/jsonbinpack](https://github.com/sourcemeta-research/jsonbinpack) - A binary JSON serialization format based on JSON Schema 2020-12 with a strong focus on space-efficiency
 - [rpbouman/huey](https://github.com/rpbouman/huey) - Browser-based data analytics & BI with DuckDB-WASM. Privacy-first: your data stays local; no server required.
 - [apple/pkl](https://github.com/apple/pkl) - A configuration as code language with rich validation and tooling.
