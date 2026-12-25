@@ -59,6 +59,7 @@
 
 ## C 
 
+- [sq6emm/open705](https://github.com/sq6emm/open705) - IC-705 fully open source firmware
 - [valkey-io/valkey](https://github.com/valkey-io/valkey) - A flexible distributed key-value database that is optimized for caching and other realtime workloads.
 - [EliasOenal/multimon-ng](https://github.com/EliasOenal/multimon-ng) - 
 
@@ -68,6 +69,7 @@
 
 ## C++ 
 
+- [richonguzman/LoRa_APRS_Tracker](https://github.com/richonguzman/LoRa_APRS_Tracker) - LoRa APRS Tracker with Tx and Rx capabilities, Messages, Wx, Winlink and more...
 - [mavlink/qgroundcontrol](https://github.com/mavlink/qgroundcontrol) - Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows)
 - [ngageoint/six-library](https://github.com/ngageoint/six-library) - Sensor Independent XML Library
 - [7h30th3r0n3/Evil-M5Project](https://github.com/7h30th3r0n3/Evil-M5Project) - Open-source offensive and defensive security firmware for M5Stack and ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck and more). One modular firmware for WiFi, BLE, NFC/RFID, Sub-GHz and 
@@ -581,6 +583,7 @@
 
 ## Python 
 
+- [movingpandas/mobiml](https://github.com/movingpandas/mobiml) - MobiML - a framework for machine learning from movement data
 - [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug boun
 - [milleleaf/world-flights](https://github.com/milleleaf/world-flights) - Worldwide flight traces from adsb.lol (ODbL): yesterday as GeoParquet + a replay file, daily; Hong Kong near-live snapshots
 - [portolan-sdi/portolan-spec](https://github.com/portolan-sdi/portolan-spec) - Specification and best practices for Portolan SDI.
@@ -671,7 +674,7 @@
 
 - [FerriteFW/ferrite](https://github.com/FerriteFW/ferrite) - Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial)
 - [Rexeh/kinfolio](https://github.com/Rexeh/kinfolio) - Self-hosted family wall-calendar maker for Immich. Creates print-ready PDFs to make your own custom calendars as a family.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers
 - [earth-mover/icechunk](https://github.com/earth-mover/icechunk) - Open-source, cloud-native transactional tensor storage engine
 - [BertCh/spatiotemporal-tiles](https://github.com/BertCh/spatiotemporal-tiles) - The open format and Rust toolchain for time-aware vector tiles: stream full-fidelity spatiotemporal data by map viewport AND time window from a static host or a live database
 - [zvec-ai/zvec-grep](https://github.com/zvec-ai/zvec-grep) - Local-first search across your workspace, built for humans and AI agents.
