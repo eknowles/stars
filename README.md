@@ -240,6 +240,7 @@
 
 ## JavaScript 
 
+- [IrvGHub/data-broker-opt-out-skill-uk](https://github.com/IrvGHub/data-broker-opt-out-skill-uk) - A Claude skill that finds UK data brokers and people-search sites holding your personal data and drafts UK GDPR erasure and objection requests.
 - [ngageoint/opensphere](https://github.com/ngageoint/opensphere) - OpenSphere
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
 - [usebruno/bruno](https://github.com/usebruno/bruno) - Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
