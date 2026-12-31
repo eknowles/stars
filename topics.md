@@ -39,6 +39,7 @@
 - [chrome-extension](#chrome-extension)
 - [claude](#claude)
 - [claude-code](#claude-code)
+- [claude-skills](#claude-skills)
 - [cli](#cli)
 - [clojure](#clojure)
 - [cloud](#cloud)
@@ -536,6 +537,10 @@
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [gotempsh/temps](https://github.com/gotempsh/temps) - AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCode — deployments, analytics, session rep
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
+
+## claude-skills 
+
+- [IrvGHub/data-broker-opt-out-skill-uk](https://github.com/IrvGHub/data-broker-opt-out-skill-uk) - A Claude skill that finds UK data brokers and people-search sites holding your personal data and drafts UK GDPR erasure and objection requests.
 
 ## cli 
 
@@ -2131,6 +2136,7 @@
 
 ## privacy 
 
+- [IrvGHub/data-broker-opt-out-skill-uk](https://github.com/IrvGHub/data-broker-opt-out-skill-uk) - A Claude skill that finds UK data brokers and people-search sites holding your personal data and drafts UK GDPR erasure and objection requests.
 - [TechnitiumSoftware/DnsServer](https://github.com/TechnitiumSoftware/DnsServer) - Technitium DNS Server
 - [lissy93/web-check](https://github.com/lissy93/web-check) - 🕵️‍♂️ All-in-one OSINT tool for analysing any website
 - [tevora-threat/Scout](https://github.com/tevora-threat/Scout) - Surveillance Detection Scout: Your Lookout on Autopilot
