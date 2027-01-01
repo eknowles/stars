@@ -229,7 +229,6 @@
 - [telicent-oss/jena-fuseki-kafka](https://github.com/telicent-oss/jena-fuseki-kafka) - Apache Jena Fuseki extension module for receiving data over Apache Kafka topics.
 - [apple/pkl](https://github.com/apple/pkl) - A configuration as code language with rich validation and tooling.
 - [praszuk/josm-fastdriveway-plugin](https://github.com/praszuk/josm-fastdriveway-plugin) - FastDriveway plugin for JOSM editor.
-- [OvertureMaps/overture-tiles](https://github.com/OvertureMaps/overture-tiles) - Create PMTiles from Overture data
 - [aklivity/zilla](https://github.com/aklivity/zilla) - 🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across providers, govern MCP tools, and connect Kafka, MQTT, and HTTP through one high-pe
 - [protomaps/basemaps](https://github.com/protomaps/basemaps) - Basemap PMTiles generation and cartographic styles for OpenStreetMap data and more
 - [sepinf-inc/IPED](https://github.com/sepinf-inc/IPED) - IPED Digital Forensic Tool - open-source software used to process and analyze digital evidence seized at crime scenes by law enforcement or in corporate investigations by private examiners.
@@ -677,7 +676,7 @@
 
 - [FerriteFW/ferrite](https://github.com/FerriteFW/ferrite) - Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial)
 - [Rexeh/kinfolio](https://github.com/Rexeh/kinfolio) - Self-hosted family wall-calendar maker for Immich. Creates print-ready PDFs to make your own custom calendars as a family.
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 - [earth-mover/icechunk](https://github.com/earth-mover/icechunk) - Open-source, cloud-native transactional tensor storage engine
 - [BertCh/spatiotemporal-tiles](https://github.com/BertCh/spatiotemporal-tiles) - The open format and Rust toolchain for time-aware vector tiles: stream full-fidelity spatiotemporal data by map viewport AND time window from a static host or a live database
 - [zvec-ai/zvec-grep](https://github.com/zvec-ai/zvec-grep) - Local-first search across your workspace, built for humans and AI agents.
@@ -698,6 +697,7 @@
 - [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) - An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime
 - [lakekeeper/lakekeeper](https://github.com/lakekeeper/lakekeeper) - Apache Iceberg REST Catalog in Rust — access control, credential vending and audit for every engine and AI agent. Apache 2.0.
 - [yshavit/mdq](https://github.com/yshavit/mdq) - like jq but for Markdown: find specific elements in a md doc
+- [OvertureMaps/overture-tiles](https://github.com/OvertureMaps/overture-tiles) - Create PMTiles from Overture data
 - [casey/just](https://github.com/casey/just) - 🤖 Just a command runner
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective) - A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
 - [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) - A command-line benchmarking tool
